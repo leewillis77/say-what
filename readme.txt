@@ -66,7 +66,7 @@ Not in the free plugin, however this is available in the [Pro version of the plu
 == Changelog ==
 
 = 2.2.6 =
-* Dependency bumps & WordPress compat improvements
+* Dependency bumps & WordPress compatibility improvements
 
 = 2.2.5 =
 * General tidy-ups and maintenance
